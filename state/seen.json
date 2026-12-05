@@ -79,17 +79,6 @@
    "travel": [],
    "first_seen": "2026-10-20T05:31:51.549074+09:00"
   },
-  "c1b407113d12f2ce": {
-   "id": "c1b407113d12f2ce",
-   "title": "スカイマーク｜★たす旅 タイムセール開催中★ 公式ダイナミックパッケージ \"たす旅\" で使える最大25,000円OFFクーポン配布中。 >詳しくはこちら",
-   "link": "https://www.skymark.co.jp/ja/campaign/tasutabi/",
-   "source": "スカイマーク（公式）",
-   "published": "2026-10-21T13:31:10.495823+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-10-21T13:31:10.495823+09:00"
-  },
   "eac9a55f3c93b9d6": {
    "id": "eac9a55f3c93b9d6",
    "title": "【見逃し厳禁！8日間限定】年内のふらっと旅は今が買い♪グットリが贈る秋のFDA特大タイムセール！(航空券＋ホテル )！さらに枚数限定九州ふっこう応援割も開催中！ - PR TIMES",
@@ -541,17 +530,6 @@
    "travel": [],
    "first_seen": "2026-10-24T01:57:14.205802+09:00"
   },
-  "6e29a7602140c846": {
-   "id": "6e29a7602140c846",
-   "title": "レンタカー格安予約は比較サイトでクーポン併用がおすすめ！じゃらん、楽天トラベルのクーポン情報更新 - トラベラーズナビ",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ud0tZTVJyZ3NkRnF2MTB0VHBpT1RIbzVib0pSMFVuSHJMUjFWTVNtcmx4NDIzbVhMaHgzeU1CSmFOc0FPb0VQWHgwcTJaeUptMmgtZlZhQ3Q2UQ?oc=5",
-   "source": "トラベラーズナビ",
-   "published": "2026-10-21T12:12:46+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-10-24T01:57:14.205802+09:00"
-  },
   "0a1e29868a0a5081": {
    "id": "0a1e29868a0a5081",
    "title": "岩手県の宿泊割引クーポン・旅行支援情報まとめ｜GoToトラベル、いわて旅割など観光キャンペーン一覧 - トラベラーズナビ",
@@ -584,17 +562,6 @@
    "dates": [
     "2026-10-23"
    ],
-   "travel": [],
-   "first_seen": "2026-10-24T06:19:10.147566+09:00"
-  },
-  "7150d7c053ef7777": {
-   "id": "7150d7c053ef7777",
-   "title": "和歌山県の宿泊割引クーポン・旅行支援情報まとめ｜GoToトラベル、わかやまリフレッシュプランなど観光キャンペーン一覧 - トラベラーズナビ",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLUjVKOGo0VVpIVXc3MHh4ZVY4NXhaR0M0TVdxMHM2X3lYQnB3MjBhZ19NdkRvVjRUQkUwZEZwTkZadEtlZEpLRE5Qai1KSkg5ZzdoUXROaXBZUUE?oc=5",
-   "source": "トラベラーズナビ",
-   "published": "2026-10-21T11:56:13+09:00",
-   "announce": false,
-   "dates": [],
    "travel": [],
    "first_seen": "2026-10-24T06:19:10.147566+09:00"
   },
@@ -9758,6 +9725,19 @@
    "dates": [],
    "travel": [],
    "first_seen": "2026-12-05T11:51:10.242459+09:00"
+  },
+  "13bc3dee2beaafe5": {
+   "id": "13bc3dee2beaafe5",
+   "title": "かけるだけで“目線動画”。49gのAIカメラサングラス「BleeqUp Ranger」が楽天スーパーSALEでポイント10倍＋3,000円OFFクーポン（12/4 20時～） (2026年12月4日掲載) - ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80MzdZbmJ0YXRuVDdWZVZLWnFoNjE5RGtiV0M4SVA3Qkt5Wlc2dVNmMHM4aFVSbTVWbEdBTlV6MHFDWldrOWVmSkNIbTdNMDhwQ3R2d3BINjM0ODFsRnlWa0xB?oc=5",
+   "source": "ライブドアニュース",
+   "published": "2026-12-04T20:30:00+09:00",
+   "announce": false,
+   "dates": [
+    "2026-12-04"
+   ],
+   "travel": [],
+   "first_seen": "2026-12-05T13:44:20.572094+09:00"
   }
  },
  "pages": {
@@ -9864,97 +9844,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
    "ok": true,
    "note": "セール関連の文 26件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
    "ok": true,
    "note": "セール関連の文 15件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
    "ok": true,
    "note": "セール関連の文 13件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 4件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-05T11:51:10.242459+09:00"
+   "checked": "2026-12-05T13:44:20.572094+09:00"
   }
  }
 }
