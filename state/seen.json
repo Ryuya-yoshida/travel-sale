@@ -189,41 +189,6 @@
    "travel": [],
    "first_seen": "2026-10-30T11:58:52.619665+09:00"
   },
-  "2d11646099c9c583": {
-   "id": "2d11646099c9c583",
-   "title": "STAR TRIP クーポンセール 数量限定 最大10,000円 OFFクーポン配布中。スターフライヤー公式ダイナミックパッケージ(航空券+宿泊)が、お得に予約できるチャンス!予約期間:11月5日(木)23:54まで!",
-   "link": "https://www.starflyer.jp/",
-   "source": "スターフライヤー（公式）",
-   "published": "2026-11-01T04:13:30.869794+09:00",
-   "announce": false,
-   "dates": [
-    "2026-11-05"
-   ],
-   "travel": [],
-   "first_seen": "2026-11-01T04:13:30.869794+09:00"
-  },
-  "0f0d76546c199979": {
-   "id": "0f0d76546c199979",
-   "title": "JR東日本びゅうツーリズム＆セールス、全4弾のブラックフライデーセール展開",
-   "link": "https://www.traicy.com/posts/20261101386291/",
-   "source": "Traicy",
-   "published": "2026-11-01T08:15:43+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-01T11:36:02.922874+09:00"
-  },
-  "1dee2ca4c763402d": {
-   "id": "1dee2ca4c763402d",
-   "title": "神戸紅茶、創業102周年を記念した限定トートバッグセットを発売！感謝祭セールやプレゼントキャンペーンも開催 - イザ！",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sUk05dGFpaFBISE9iZkpfbW5RLTRDOVdmUS0wOGNHR21vOU1QSklHTFVQWkJCOXZ5WWZkRGFSb2ZxVjg3WGN6YjJPOFdCS0gwYUotZFdMTDkzVmVYcG80R1VzZENZTXdpOHFDZmViOFlCNEdfS3BHNjdB?oc=5",
-   "source": "イザ！",
-   "published": "2026-11-01T13:00:00+09:00",
-   "announce": true,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-01T22:10:09.221415+09:00"
-  },
   "efecec96bfa0f5f1": {
    "id": "efecec96bfa0f5f1",
    "title": "成田空港、早朝便利用者にP2駐車場の予約料無料クーポン配布 11月1日から30日まで - TRAICY（トライシー）",
@@ -234,17 +199,6 @@
    "dates": [
     "2026-11-01"
    ],
-   "travel": [],
-   "first_seen": "2026-11-01T22:10:09.221415+09:00"
-  },
-  "8611ec28f666c1e3": {
-   "id": "8611ec28f666c1e3",
-   "title": "会津美里町「みさとに泊まろう！宿泊割引キャンペーン」福島県また来て割と併用で1人6,000円割引 - トラベラーズナビ",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ck5rMU40WDdkeFA4a1FJUVFfRHI0LWZ2c3puOW8wRXZGM0g0MFRUWnB4MXpadVZtTW1yRXhnckhZbkxUWXFWSVhScXQ2OWcxNFN3UjkxWlItVDA?oc=5",
-   "source": "トラベラーズナビ",
-   "published": "2026-11-01T10:50:06+09:00",
-   "announce": false,
-   "dates": [],
    "travel": [],
    "first_seen": "2026-11-01T22:10:09.221415+09:00"
   },
@@ -398,19 +352,6 @@
    "dates": [
     "2026-11-02",
     "2026-11-09"
-   ],
-   "travel": [],
-   "first_seen": "2026-11-02T19:52:56.211548+09:00"
-  },
-  "37c24767c38064f1": {
-   "id": "37c24767c38064f1",
-   "title": "福島県の旅行支援「また来て割」第4期11月1日予約開始、宿泊1人3,000円割引 - トラベラーズナビ",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wSXJHbUhPTklqdll0X2NMYXJBckpUNWxEYVhSVlZRYlRxZ2U0RVFxaHZYNTNNZHNwUnFOaUJhNHZ5YkJ4aGhodmh4RjIxY1ZFbGgwdXE4N3J5bzVmbzc0YjNsUEJUelFv?oc=5",
-   "source": "トラベラーズナビ",
-   "published": "2026-11-01T05:00:26+09:00",
-   "announce": true,
-   "dates": [
-    "2026-11-01"
    ],
    "travel": [],
    "first_seen": "2026-11-02T19:52:56.211548+09:00"
@@ -10499,6 +10440,148 @@
    ],
    "travel": [],
    "first_seen": "2026-12-16T02:03:37.333313+09:00"
+  },
+  "6478218be8433e59": {
+   "id": "6478218be8433e59",
+   "title": "イースター航空、日本からソウル・釜山まで片道「2,000円」からのセールを12月16日10時から開催《2月～3月搭乗分》 - sky-budget スカイバジェット",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KUFRidloyN3Q2YTJzR05NRVJNaGJROWZpY2s2dks4Z2JDQzRlS0UzS0pWTUN6OUk1RE9wOVJqM1djWm92VXZwa3NmOGRqYzVpY0lPZFhvRmFBaExHTExBaG9ZRmZXSHVyRTlkTg?oc=5",
+   "source": "sky-budget スカイバジェット",
+   "published": "2026-12-16T07:53:41+09:00",
+   "announce": false,
+   "dates": [
+    "2026-12-16"
+   ],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "422d90adcebc5e65": {
+   "id": "422d90adcebc5e65",
+   "title": "アイベックスエアラインズ、片道6,820円からのタイムセールを12月18日から開催 - sky-budget スカイバジェット",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KR3BRNXhQbXk2a0xaS0tXQmlPVkpSNDdpQlAxR0RQblFEempVblRZTXdvWTRVTXRDSVNrUVdNcUs5ZWdHMUJSdkxxUGVKNDcxNXFSMVNJdDViU1A4eEYtaXhQUWViVkdkUmVCNER3?oc=5",
+   "source": "sky-budget スカイバジェット",
+   "published": "2026-12-16T14:29:32+09:00",
+   "announce": false,
+   "dates": [
+    "2026-12-18"
+   ],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "a082bbaf021f964f": {
+   "id": "a082bbaf021f964f",
+   "title": "ヤフートラベル、「超PayPay祭 48時間セール」を開催中 12月17日正午まで - TRAICY（トライシー）",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rZkF1V1FQbXI2bU03UExQOUk4amJ4R3l3b3M2Qzd6Wkx4RGVRX1M1S1R4TS1NS2xtd3R4S1EtTWQ4c3oyU0Fz?oc=5",
+   "source": "TRAICY（トライシー）",
+   "published": "2026-12-16T11:51:20+09:00",
+   "announce": false,
+   "dates": [
+    "2026-12-17"
+   ],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "6a30b7d29de1ff7b": {
+   "id": "6a30b7d29de1ff7b",
+   "title": "じゃらんの九州ふっこう応援割、12月16日予約再開！クーポン・セール併用割引まとめ - トラベラーズナビ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oN29TRThYNDA5T05iaHowYklzNHI1cEpTTGNVZ0xhWWNENGZ1NngtcjUxOHRhTEJCTThjNzdEQ3FITFYtbDMzN3hUMFBsdm1zSFlLUFRORjFsT2RLdnRfY0c1RQ?oc=5",
+   "source": "トラベラーズナビ",
+   "published": "2026-12-16T00:00:55+09:00",
+   "announce": false,
+   "dates": [
+    "2026-12-16"
+   ],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "371b4bd12e85584b": {
+   "id": "371b4bd12e85584b",
+   "title": "コリアグランドセール2027はいつ？韓国旅行のクーポンの使い方と明洞ウェルカムセンター - K-TREND TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZZlloY2ZvNWhrZVhQM1daT0hxSEViUVVlX19oNy16QWktRDE1NXdtVGhfUFpHLTFyNnFZM0pYNzZ6dzNvSVlGWU1TWHRNa2hvOTJaY1QtWkJ4VWRpS1E?oc=5",
+   "source": "K-TREND TIMES",
+   "published": "2026-12-16T10:15:41+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "6d2f3c045b07eceb": {
+   "id": "6d2f3c045b07eceb",
+   "title": "【最大35%OFF】大阪の人気ホテル5選！冬休み〜春の旅行をお得に予約【楽天トラベル スーパーSALE】 - ウォーカープラス",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mdzdJR3BZZEs0aS1xOXJtd25GNVY0NDBnYjlkcGVWTXFOdTlFS0tZN2xWRzNjMlFMQVJaa1FmTGszMlhRaGtCd1FvZVFyQThCbEpUbk1B?oc=5",
+   "source": "ウォーカープラス",
+   "published": "2026-12-16T08:29:00+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "54c1ea96ecba321b": {
+   "id": "54c1ea96ecba321b",
+   "title": "【最大35%OFF】天然温泉・サウナでくつろげる仙台のホテル5選【楽天トラベル スーパーSALE】 - ウォーカープラス",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10VWhPcXpkemFMTmFlbi1tSWRERWxkeXZ2eUV6b1hCSUpkUXJ3cU5MMFMyVUFXUmtPMG5GMV82NVpzOGNwX2NBY1Ftc1h6NVBMVnRQclhB0gFbQVVfeXFMT1ZHLXVrT2RmR2pTT09yT1NMaHgzcUxOLXBjN0dGaTNWMjkyd0xfTGx6MzlDVHlsX01SajJ1aXZZUHJoSlU5c1RJSUMybjBqS3cwWGlPTEYycVpvMA?oc=5",
+   "source": "ウォーカープラス",
+   "published": "2026-12-16T08:29:00+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "bd4d320a997c9728": {
+   "id": "bd4d320a997c9728",
+   "title": "画像5 / 5＞【最大35%OFF】天然温泉・サウナでくつろげる仙台のホテル5選【楽天トラベル スーパーSALE】 - ウォーカープラス",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvVU9wUmJZczVibnRFOGNjSGhRNzlOQ2F5MWZ0TXBXSWdUNGFfN0dLVUZ2RlRqVkd4c0ZvTERqLXBzaHVmU3NISHk1X0xwNDVrWXlzTDdXZmdwTGUtM3ZZQmpkeHRtb1AtUExNZ1d3?oc=5",
+   "source": "ウォーカープラス",
+   "published": "2026-12-16T08:29:00+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "fdd9e31e1d6efdbb": {
+   "id": "fdd9e31e1d6efdbb",
+   "title": "【2026年】旅行好きの筆者が実践するふるさと納税！お得な返礼品の選び方と旅行クーポン活用術 - トラベラーズナビ",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xWGRfb2NmMTNUSFB5RG5xN1J4VktFcVlEOWZlNHVxOEE5bXZtbXg3LVdkRFlqYjBfYWZCMHZ5UElQaWdCd3VtZVc2R0JobG9tOVRidVdMSVZiY0Vm?oc=5",
+   "source": "トラベラーズナビ",
+   "published": "2026-12-13T00:35:42+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "4433bcd53c4c4658": {
+   "id": "4433bcd53c4c4658",
+   "title": "たびらいレンタカー【最大53%OFF】年に一度のスペシャルセール「たびらい大感謝祭2027」開催！ - Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84aXZGVE1LZjhpTHlVTnliaFVTb01PdHBPYklxSS1pdGxBUzBsaEd0d29sNkFuTHpoMGVwVURJay1KV2J1RGNpZDk2M3NKeUlsUm4xbk1lb1dETUh5Z2NLMmlvcGh1MEtQY3l0ODV6ejdGQQ?oc=5",
+   "source": "Infoseek",
+   "published": "2026-12-16T12:00:00+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "ee1807da80992993": {
+   "id": "ee1807da80992993",
+   "title": "楽天トラベルの九州ふっこう応援割、12月16日佐賀県予約再開！クーポン・セール併用割引まとめ - トラベラーズナビ",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rX05wWTlXZnNvTVFpYTFXZzdyTENUUEFCVnhMQU9lT2V4bWlhWlB6djh5MjNQcGg2VlFESnN4Y2pHRm1IbWVhXzZ0ZmtHUjEzTEQ4NVBUYkpyUFQxSkJTOUtsRllNZw?oc=5",
+   "source": "トラベラーズナビ",
+   "published": "2026-12-16T09:04:19+09:00",
+   "announce": false,
+   "dates": [
+    "2026-12-16"
+   ],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
+  },
+  "5571031c4f159803": {
+   "id": "5571031c4f159803",
+   "title": "要エントリー スターフライヤーJCBカード限定キャンペーン 最大10,500マイル",
+   "link": "https://www.starflyer.jp/campaign/2026/creditcard_jcb/",
+   "source": "スターフライヤー（公式）",
+   "published": "2026-12-16T14:51:42.830604+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-16T14:51:42.830604+09:00"
   }
  },
  "pages": {
@@ -10588,7 +10671,7 @@
    "キャンペーン一覧へ",
    "キャンペーン情報",
    "予約開始日およびご購入期限",
-   "運航再開記念セール 北九州ー台北線 5,000円~(片道)2026.9.2 運航再開"
+   "要エントリー スターフライヤーJCBカード限定キャンペーン 最大10,500マイル"
   ],
   "https://www.solaseedair.jp/": [
    "キャンペーン",
@@ -10603,97 +10686,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
    "ok": true,
    "note": "セール関連の文 27件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
    "ok": true,
    "note": "セール関連の文 15件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
    "ok": true,
    "note": "セール関連の文 13件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 4件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
-   "ok": false,
-   "note": "HTTP 503",
-   "checked": "2026-12-16T02:03:37.333313+09:00"
+   "ok": true,
+   "note": "セール関連の文 1件",
+   "checked": "2026-12-16T14:51:42.830604+09:00"
   }
  }
 }
