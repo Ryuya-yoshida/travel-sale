@@ -649,17 +649,6 @@
    "travel": [],
    "first_seen": "2026-11-07T01:42:36.745998+09:00"
   },
-  "02b5c9541a99c9dd": {
-   "id": "02b5c9541a99c9dd",
-   "title": "【Amazonセール】Apple「iPad（第10世代）」「iPad Air（第5世代) 」「iPad mini（第6世代） 」の整備済み品がお買い得！ - GAME Watch",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRVjBoelBDeFlYcGNYU0JMbHhMa0FmT3lTcW5YbTFYMVd3UGFaQUEyQjBEYnd5ZVFhck5rczJxT3VPeUY0TjZjWlByRVVFTmJSU1M2amR0ck9USWlWbDNqSFh4V1h6UQ?oc=5",
-   "source": "GAME Watch",
-   "published": "2026-11-04T00:05:00+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-07T01:42:36.745998+09:00"
-  },
   "e9b971bb79516e42": {
    "id": "e9b971bb79516e42",
    "title": "【Amazonセール】「INZONE Buds」「INZONE H9 II」ソニーのゲーミングイヤホン＆ヘッドセットがセール価格に - GAME Watch",
@@ -10954,70 +10943,100 @@
    "dates": [],
    "travel": [],
    "first_seen": "2026-12-18T18:24:26.421475+09:00"
+  },
+  "2eeec377c1bec119": {
+   "id": "2eeec377c1bec119",
+   "title": "ジェットスター、国内17路線が片道3790円～の「スーパースターセール」実施中。2027年上半期搭乗分が対象 - トラベル Watch",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xa2lNejVkZFNjQTRzbnNBMXVHMW96b1Zld2FUa0FRNk9nTUVRTmlucnV2cEYyZmc5TURKeEpXaHdjRTkyU0dTbHhZZUwzM1JnOGlRRjhqZUdrZVUzY3RiU1k2X2F1c3pw?oc=5",
+   "source": "トラベル Watch",
+   "published": "2026-12-18T19:25:50+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-19T02:39:16.956721+09:00"
+  },
+  "0b26cfea0c1a5ad2": {
+   "id": "0b26cfea0c1a5ad2",
+   "title": "七輪焼肉 安安、大阪・東海エリアで年末年始セール - Dellows News",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MVkQxb1JVOXZ6MkxQSFQ2R3FpRF9HXzk1dlhRWFVHYkFfaDFfdXYwaDByTE03MWo5SWwtOWoxVVo2aXhSang4?oc=5",
+   "source": "Dellows News",
+   "published": "2026-12-18T16:58:21+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-19T02:39:16.956721+09:00"
+  },
+  "e1691535a0ae882b": {
+   "id": "e1691535a0ae882b",
+   "title": "【相場大暴落中の\"大特価\"に、クリスマスの特別価格を上乗せ】 陽吉グループ、高級時計の\"クリスマスセール\"を実施中 今年いちばん買いやすい冬に、世界最安値を目指して ― 銀座・大阪・オンラインで - Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZa3pZNzRrYTItM0NjemhodnZiX0xneE13QUdtZlEwX2V6NUpQanNEOTEwSW4xZW9uNE5QSWhNOFpEOW03b0R1cjVsajNHZnc?oc=5",
+   "source": "Newscast.jp",
+   "published": "2026-12-18T13:00:00+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-19T02:39:16.956721+09:00"
+  },
+  "66aa867e1ee7910d": {
+   "id": "66aa867e1ee7910d",
+   "title": "自宅で遊べるリアル脱出ゲーム最新作『ゆるゆる生配信する推しは100万回死ぬ』Steamウィンターセールで過去最大の30%OFFに！ - Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Wak5JYWZEQVVzb3J6WWNTMzdvSnpfNVdSTzN0RnllZXI3STZmUTdxOGRoNjdPYzg3N0dWQldKQXBLR1E2UjF3V1NRVWhCOG8?oc=5",
+   "source": "Newscast.jp",
+   "published": "2026-12-18T03:00:00+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-19T02:39:16.956721+09:00"
+  },
+  "aa6f58c85f0460ba": {
+   "id": "aa6f58c85f0460ba",
+   "title": "Switch2/Switchソフトがお買い得！ニンテンドーeショップのセール情報が更新 - GAME Watch",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xWWJ6RFhJUkxuWDlTZGZaWWVpcXFDOGRCcFlFZFlXbHNzbnkta3A1VXJWQTZqc1JiZXB6NWhidndpQktkUUx2ZC1wSEgwX3liZHBhbUdoQlRyRGRuRm9aRWtpZldsdw?oc=5",
+   "source": "GAME Watch",
+   "published": "2026-12-17T11:00:40+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-19T02:39:16.956721+09:00"
+  },
+  "11035b9ac210732a": {
+   "id": "11035b9ac210732a",
+   "title": "【最大35%OFF】移動がラクな東京駅・品川の駅近ホテル5選！駅直結や徒歩3分以内も【楽天トラベル スーパーSALE】 - ウォーカープラス",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYd0hUWWlYSGxob3dwcGNCWVlIQ3gzTHowWG1uOWwxSlBiODFLLTk0VlJ3WUZUT3JiaG9BSFhBZnF4aVdsZjhiMnhiNDVfaFFFNEFYNVl30gFbQVVfeXFMTVZEUDBucktPcEdJejE3RkNOMzB1aldNVVNvUk5KYlM3U3FSakRDYUJiMm55ZmpUQVhTNEVpandtX3pNSVRvUXdsNm9UZDIxV2hCT09naUhLNUtNOA?oc=5",
+   "source": "ウォーカープラス",
+   "published": "2026-12-18T08:29:00+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-19T02:39:16.956721+09:00"
+  },
+  "961711d430bd673b": {
+   "id": "961711d430bd673b",
+   "title": "【最大35%OFF】冬に行きたい加賀温泉郷の人気宿5選！山中・山代・片山津の宿【楽天トラベル スーパーSALE】 - ウォーカープラス",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfb29qQTBHaHoyMVNSNEtLWWh1UElJMU9DT0FUQVg3TlJVQzlwNXcyR0hobXhyQ2dJSE81azhWZlNoODgwaXF1ZlRHbUFyQWJseFllMkpR0gFbQVVfeXFMTUk1a0Y4VGZ2VUZqd1NuUl9SamJwUkstbGhQalhyek13V0d3c0lSNlNJWnhBbzlON0x1TzVteXlSa0o2OG1tU0V3eTRJN3l5M1FTaFhaV0dUWjlVSQ?oc=5",
+   "source": "ウォーカープラス",
+   "published": "2026-12-18T08:29:00+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-19T02:39:16.956721+09:00"
+  },
+  "2e456abccf52777d": {
+   "id": "2e456abccf52777d",
+   "title": "1室2名で最安値80ドル～！14時レイトチェックアウト＆お子様連れに嬉しい特典付き「公式サイト限定！クリスマスセール 2026」を開催！ - ラブすぽ",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPSGR5YU1yQTJxQlVJUWh3RWp3SW8xQ2VQS2xuR2R4SmlLOW9FclVNRDVUVFpnTUVPbWFCTTgyMzJIeHZ4OVcyQTJUZEUzTTM3NnVvdnl5RmZ2dFJadzlBM3FNM1NBSXdWWm9nUm0tM1IxdXRjSDlpaFZsd2JBSWZtVWNvVnNsWEl1TnVZakZtM2x3MzFqVGNYanpwVXI0YWtKd3lzX0VZX0F0b3A0UGd6QnpHZDV5U1JId2hSTlR2c0FDandJQ041WGV2R2NlNlRhcW5fSDZXVkZMQjhta2FmR1pYRHBOWFZfXzlWTUxxSUZTSTYycGlMNVFNUXpDVFVYUTcyYk53enFWZXJNQWo1b2J4a1hIMlBySXV3WlF3SFhtN2FhQ1dMNTVYTXNubkFNRzNnQk9XN3MwZWJYSEExQmNmVGRvdUI2?oc=5",
+   "source": "ラブすぽ",
+   "published": "2026-12-14T00:56:34+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-19T02:39:16.956721+09:00"
   }
  },
  "pages": {
-  "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/": [
-   "1 豊富なネットワークで希望のフライトが見つかる 人気の路線にセール運賃をご用意。あなたにピッタリのフライトを見つけよう。",
-   "2 ANAの快適さを、この機会に おトクなセール運賃で、ANAならではの快適な空間とこだわりのサービスをお楽しみください。",
-   "2026年12月9日(水)0:00からの販売開始を予定していますが、セール運賃の反映に時間を要する場合があります。",
-   "5/17まで国内タイムセール開催!航空券の次はホテルの予約をしよう ANAなら豊富なホテルラインアップをご用意! さらにマイルも貯まる使える!",
-   "ANAおすすめセール路線",
-   "ANAタイムセールで、 旅先の楽しみをもっと。",
-   "ANAタイムセールのポイント",
-   "MYキャンペーン",
-   "その他のセールもチェック!",
-   "キャンペーンEdyの交換",
-   "キャンペーン実施中 ボーナスマイルやクーポン期間限定プレゼントが盛りだくさん!",
-   "キャンペーン情報",
-   "セール運賃でも ANAのマイルが貯まります。",
-   "セール運賃に関するご注意",
-   "セール運賃のご紹介",
-   "セール運賃の詳細",
-   "セール運賃は販売期間(2026年12月9日(水)0:00~12月15日(火)23:59)外に検索・空席照会には表示されません。また販売期間内にご購入までお済ませいただいた場合に限り適用されます。",
-   "タイムセール同時開催!",
-   "タイムセール概要",
-   "乗ってもらえる!ANA高松空港発 北海道乗り継ぎキャンペーン! 4,000円分の電子クーポンプレゼント! 対象搭乗期間:2026年12月1日(火)~2027年3月20日(土)",
-   "国内ツアータイムセール おトクなクーポン配布! 販売期間:2026年5月16日(土)0:00~5月17日(日)23:59",
-   "国内ツアータイムセール この夏はどこへ行く?夏旅行を予約しよう! おトクなクーポン配布! 販売期間:2026年5月16日(土)0:00~5月17日(日)23:59",
-   "国際線航空券タイムセール 販売期間:2026年10月15日(木)0:00~10月21日(水)23:59",
-   "新千歳発中標津行朝一便(ANA4881便)搭乗キャンペーン 対象搭乗期間内にANA4881便利用且つ、同路線を往復でご利用の方先着800名様へ2,500円分の電子クーポンをプレゼント 対象搭乗期間 2026年12月1日~2027年2月28日",
-   "熊本城の魅力掘り起こしキャンペーン ANA熊本線往復ご搭乗でオリジナル御城印をプレゼント 対象搭乗期間2027年1月4日(月)~2027年3月7日(日)",
-   "販売期間:2026年12月9日(水)0:00~12月15日(火)23:59",
-   "販売期間:2026年12月9日(水)0:00~12月15日(火)23:59 搭乗期間:2027年1月18日(月)~5月31日(月)"
-  ],
-  "https://www.ana.co.jp/ja/jp/international/theme/special_prj/": [
-   "1 豊富なネットワークで行きたい国や希望のフライトが見つかる 数ある人気都市への直行便をセール運賃でご用意。あなたにぴったりのフライトを見つけよう。",
-   "3 よくあるご質問へ タイムセールを上手に活用して旅を計画! ご購入にあたっての不明点を解消しましょう。",
-   "ANAタイムセールのポイント",
-   "ANAマイレージクラブ会員でなくてもタイムセールの航空券は購入できますか。",
-   "MYキャンペーン",
-   "その他のセールもチェック!",
-   "キャンペーンEdyの交換",
-   "セール中の国際線航空券",
-   "セール運賃でもANAのマイルが貯まります。",
-   "タイムセールでよくある質問",
-   "タイムセール概要",
-   "国際線航空券 タイムセール",
-   "掲載されている都市・路線以外もタイムセール対象ですか。",
-   "販売期間:2026年11月25日(水)0:00~11月30日(月)23:59 搭乗期間:2026年12月1日(火)~2027年8月31日(火)",
-   "販売期間:2026年11月25日(水)0:00~11月30日(月)23:59 搭乗期間:2026年12月1日(火)~2027年8月31日(火) *路線により搭乗期間・タイムセール運賃の適用除外期間が異なります。"
-  ],
-  "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/": [
-   "MYキャンペーン",
-   "さらに11月タイムセール期間中限定!ダイナミックパッケージ購入&ANA Traveler's TVに有料会員登録で1,000マイルプレゼント!",
-   "その他のセールもチェック!",
-   "キャンペーンEdyの交換",
-   "キャンペーン実施中 ボーナスマイルやクーポン期間限定プレゼントが盛りだくさん!",
-   "タイムセールで もっとおトク に",
-   "タイムセールクーポンの他にも、おトクなクーポンをご用意!",
-   "タイムセール期間",
-   "タイムセール期間:2025年11月11日(火)0:00~2025年11月19日(水)23:59 9日間 設定期間:2026年1月1日(木)~2026年3月31日(火)",
-   "タイムセール概要",
-   "国内ツアーが、 期間限定の タイムセール価格 に!",
-   "国内ツアーの タイムセールでよくある質問",
-   "福島空港Winter旅キャンペーン+(プラス)"
-  ],
+  "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/": [],
+  "https://www.ana.co.jp/ja/jp/international/theme/special_prj/": [],
+  "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/": [],
   "https://www.flypeach.com/": [
    "2027 HAPPY BAG 販売開始!",
    "2027年夏ダイヤ販売開始!(一部路線のみ)",
@@ -11062,97 +11081,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
-   "ok": true,
-   "note": "セール関連の文 27件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "ok": false,
+   "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
-   "ok": true,
-   "note": "セール関連の文 15件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "ok": false,
+   "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
-   "ok": true,
-   "note": "セール関連の文 13件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "ok": false,
+   "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 6件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 6件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-18T18:24:26.421475+09:00"
+   "checked": "2026-12-19T02:39:16.956721+09:00"
   }
  }
 }
