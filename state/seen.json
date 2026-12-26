@@ -11671,97 +11671,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 10件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-27T02:36:49.906510+09:00"
+   "checked": "2026-12-27T06:40:04.150418+09:00"
   }
  }
 }
