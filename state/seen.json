@@ -244,17 +244,6 @@
    "travel": [],
    "first_seen": "2026-11-10T01:00:15.767693+09:00"
   },
-  "c5f9f90fbf60b2fc": {
-   "id": "c5f9f90fbf60b2fc",
-   "title": "IHGホテルズ＆リゾーツ、「IHGぷくたびキャンペーン」を開催　ゲームで無料宿泊券が当たる",
-   "link": "https://www.traicy.com/posts/20261111385722/",
-   "source": "Traicy",
-   "published": "2026-11-11T06:15:49+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-11T10:11:31.446880+09:00"
-  },
   "3a00e7e3a5e0541f": {
    "id": "3a00e7e3a5e0541f",
    "title": "ベトジェットエア、日本～ベトナム直行便全路線でセール 片道総額21,000円から - TRAICY（トライシー）",
@@ -11582,6 +11571,41 @@
    ],
    "travel": [],
    "first_seen": "2026-12-26T03:38:40.807082+09:00"
+  },
+  "9117420cf483c9d3": {
+   "id": "9117420cf483c9d3",
+   "title": "トキエア、民事再生開始決定の翌日に片道3333円セール Xで応援の一方、安売りに疑問も - ケンオー・ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hT3dwb0ctZ3dnZGc2OXlGVVFNVHVxQ2VGREVGM3VwVXMzSzMzanZNZEFndUQyWEVNbGlOdmZuMVpUMzdjUm5NOFBB?oc=5",
+   "source": "ケンオー・ドットコム",
+   "published": "2026-12-25T12:32:54+09:00",
+   "announce": true,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-26T10:03:10.393533+09:00"
+  },
+  "b1686dc89fa77018": {
+   "id": "b1686dc89fa77018",
+   "title": "スカイマーク「たす旅」ハッピークリスマスTIMESALEはいつまで？予約は2026年12月25日17:00まで - airstair.jp",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tbFVPcFhLUENQZW5oSWFXZmRFUEc4aDNhZDlHakJTM2F1Nnd1dHVsbkZGTjBzWmVSQ2tzaVF5akttMlI3c1I5WU9ZT19TQQ?oc=5",
+   "source": "airstair.jp",
+   "published": "2026-12-23T09:00:00+09:00",
+   "announce": false,
+   "dates": [
+    "2026-12-25"
+   ],
+   "travel": [],
+   "first_seen": "2026-12-26T10:03:10.393533+09:00"
+  },
+  "058025011fc07253": {
+   "id": "058025011fc07253",
+   "title": "【JTB福春2027】ハワイ6日間が135,800円～！JAL利用・燃油サーチャージ込み＆3,000円割引クーポンも - Hawaii-ne ハワイいいね!!",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tUUVSSXA2TEhaZS05akMtSnRNaWVWWENNand5ek1qR1hDbTJMcWh2cllEbzlBdFBEeEhaVWx3WE9uVUE0TWJJVXd5R0ZPckg3b0Nn?oc=5",
+   "source": "Hawaii-ne ハワイいいね!!",
+   "published": "2026-12-26T07:00:17+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2026-12-26T10:03:10.393533+09:00"
   }
  },
  "pages": {
@@ -11634,97 +11658,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 10件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-26T03:38:40.807082+09:00"
+   "checked": "2026-12-26T10:03:10.393533+09:00"
   }
  }
 }
