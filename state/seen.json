@@ -292,17 +292,6 @@
    "travel": [],
    "first_seen": "2026-11-12T11:12:13.980525+09:00"
   },
-  "6df43eeb735c182e": {
-   "id": "6df43eeb735c182e",
-   "title": "エアアジア、マレーシア行きでセール　最大15％オフ",
-   "link": "https://www.traicy.com/posts/20261111387674/",
-   "source": "Traicy",
-   "published": "2026-11-11T18:13:27+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-12T11:12:13.980525+09:00"
-  },
   "c9729645936e61d6": {
    "id": "c9729645936e61d6",
    "title": "キャセイパシフィック航空、東南アジア行きで最大24％オフのセール開催　クアラルンプール往復8.7万円台から",
@@ -995,17 +984,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUE53X0VqWnp1V0ZFbnI5QkF1TWQyekowbVRlSDdZNHRXNVRvanVEU3VvVnQzTXJxdTRLMWFaV1M3aXdXQWlNdmZoUGZaSjhIaUV1YzlIQURlZFBGNVNPZUZlV25uTXBjX0IxWEhzSVBwclNfSTdUUDk1ZzJIMXM?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-11-13T14:58:00+09:00",
-   "announce": true,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-16T01:15:21.486897+09:00"
-  },
-  "5e948797950b93c0": {
-   "id": "5e948797950b93c0",
-   "title": "JR東海ツアーズ、新幹線＋ホテルがお得な「BLACK FRIDAY SALE」。LINE連携の先行セール開始、連泊割も新登場 - Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iSG14NDBDWVBZRnFQVTdvZHpqUWlJaDl2TG1RakNXWVFhUE8xcGtMZTg1X25kQVRKeVExVmNxX3V5M0VCRk9XRUZMWDdZRjRidXVaVEpsYnlEUkpIek5Xc3hMX0JWUzl0dDhkUlBOOGpsY2dtX1BrcUh2UmJDRGM?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-11-11T14:36:00+09:00",
    "announce": true,
    "dates": [],
    "travel": [],
@@ -11702,97 +11680,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 10件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 2件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 5件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2026-12-26T12:23:34.997523+09:00"
+   "checked": "2026-12-26T18:42:59.859437+09:00"
   }
  }
 }
