@@ -344,28 +344,6 @@
    "travel": [],
    "first_seen": "2026-11-18T00:52:48.914026+09:00"
   },
-  "f41dea3f4f297006": {
-   "id": "f41dea3f4f297006",
-   "title": "フィジー・エアウェイズ、オセアニア行きでセール開催　往復75,000円から",
-   "link": "https://www.traicy.com/posts/20261117388299/",
-   "source": "Traicy",
-   "published": "2026-11-17T14:15:19+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-18T00:52:48.914026+09:00"
-  },
-  "ab64a5b9fd5f7c3a": {
-   "id": "ab64a5b9fd5f7c3a",
-   "title": "エアアジアグループ、タイ行きでセール　最大15％オフ",
-   "link": "https://www.traicy.com/posts/20261117388295/",
-   "source": "Traicy",
-   "published": "2026-11-17T13:37:16+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-18T00:52:48.914026+09:00"
-  },
   "629991b294eb209d": {
    "id": "629991b294eb209d",
    "title": "マルエーフェリーとマリックスライン、新割引制度を11月1日導入　7日前までにネット予約で15％オフなど",
@@ -549,17 +527,6 @@
    "dates": [
     "2027-11-18"
    ],
-   "travel": [],
-   "first_seen": "2026-11-19T05:23:14.213391+09:00"
-  },
-  "ae937faf5d8c052f": {
-   "id": "ae937faf5d8c052f",
-   "title": "宮崎県の宿泊割引クーポン・旅行支援情報まとめ｜みやざき割など観光キャンペーン一覧 - トラベラーズナビ",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03V255RGtmNy02eXJzVTQ4cHdyZlJ0bnpJdlRrZzBIY0RvelZJRmwwZjFoM0dCV3JPdXJIY1ExcUdteVhpNXQzcERqdXNlcDRROGN4eHdtRER5cGJReVlXa0hB?oc=5",
-   "source": "トラベラーズナビ",
-   "published": "2026-11-17T14:52:21+09:00",
-   "announce": false,
-   "dates": [],
    "travel": [],
    "first_seen": "2026-11-19T05:23:14.213391+09:00"
   },
@@ -1069,17 +1036,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FME1hOG5xd3pOZmkyUUk3dU5ZNkRUa1NwTi01MzdfM1o4cmh1aUkyLXgyWmZ0WlBFNXBkT282R09GYWtSOW5JUWlNU1BqeUhh?oc=5",
    "source": "るるぶWeb",
    "published": "2026-11-19T15:02:56+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-20T20:21:18.067402+09:00"
-  },
-  "2b0a3264de22ccd6": {
-   "id": "2b0a3264de22ccd6",
-   "title": "海外eSIMアプリ「トリファ」、三井住友カード会員・V会員が使える旅行予約サイト「Vトリップ」利用者向けにキャンペーンを開催 - Infoseek",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Tam1LXzByN3JNSi1BM09oT3RKQ0xwRGpfbVl5c2VCdFlYaGlrQi1ud3NNaWh5VWtYUmZPNkVDWHFQSENPRWxPc3paVHBZME9BdGc1dXpxR0ExeGJDZ0NVYWdiVkZDRnNIeS1EbTY5UWxMdw?oc=5",
-   "source": "Infoseek",
-   "published": "2026-11-17T15:00:00+09:00",
    "announce": false,
    "dates": [],
    "travel": [],
@@ -11313,97 +11269,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 8件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 8件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 6件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 4件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2027-01-01T13:02:57.685695+09:00"
+   "checked": "2027-01-01T15:33:41.932397+09:00"
   }
  }
 }
