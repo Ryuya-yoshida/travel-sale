@@ -335,28 +335,6 @@
    "travel": [],
    "first_seen": "2026-11-18T09:53:51.839769+09:00"
   },
-  "bc5f3886ace78695": {
-   "id": "bc5f3886ace78695",
-   "title": "JAL、国際線航空券でブラックフライデータイムセール開催中 台北往復5.9万円、ホノルル往復11万円など - TRAICY（トライシー）",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XMEVtRG0wMDZYWms0Y3loZ0s1UE5SWnBZd1RrQWtzRmMzamNtVG9TQzlnNTRMLWdXY0tya1NCeS1xT3QtXzFR?oc=5",
-   "source": "TRAICY（トライシー）",
-   "published": "2026-11-18T12:13:38+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-18T13:43:46.197011+09:00"
-  },
-  "a4141eb6c1632576": {
-   "id": "a4141eb6c1632576",
-   "title": "IHGホテルズ＆リゾーツ、会員は最大30％オフの「サイバーセール」開催！ - PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JY3N4aEJCX2lqNHVkQXNRM2JhMndRNC1nN2ZWZXRVWnZuamV1NnNfZnljYzl5am5HaXJRbFJuemRrRGlLWk1qVjNwMEtwempTTUF6TDFEX0Y1cTlza3pEQm5RVm5SelFZQ2c?oc=5",
-   "source": "PR TIMES",
-   "published": "2026-11-18T10:02:10+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-18T13:43:46.197011+09:00"
-  },
   "0be440bb2ed2cea3": {
    "id": "0be440bb2ed2cea3",
    "title": "スカイマーク｜★たす旅 BLACK FRIDAY TIME SALE開催中★ 公式ダイナミックパッケージ \"たす旅\" で使える最大50,000円OFFクーポン配布中。 >詳しくはこちら",
@@ -413,17 +391,6 @@
    "dates": [
     "2027-11-18"
    ],
-   "travel": [],
-   "first_seen": "2026-11-18T20:28:51.210721+09:00"
-  },
-  "cb620fb53a2e13d3": {
-   "id": "cb620fb53a2e13d3",
-   "title": "JTB、「ブラックフライデー2026」開催　ツアーで特別価格、クーポン配布など",
-   "link": "https://www.traicy.com/posts/20261118388199/",
-   "source": "Traicy",
-   "published": "2026-11-18T11:35:19+09:00",
-   "announce": false,
-   "dates": [],
    "travel": [],
    "first_seen": "2026-11-18T20:28:51.210721+09:00"
   },
@@ -11086,6 +11053,17 @@
    "dates": [],
    "travel": [],
    "first_seen": "2027-01-02T08:28:15.874950+09:00"
+  },
+  "5b6322aedffd30d4": {
+   "id": "5b6322aedffd30d4",
+   "title": "トリニティ航空、日本発着路線を対象に燃油・諸税込み片道16,650円からの「トリどきセール」を開催中 - sky-budget スカイバジェット",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82YmhtdGxRM2dOaU91MTI1aFM2MXZYT2I0Ym9jam1zSGloUWhlb0phY211YTJGeldLZkxrQXAyREc1RnVkdFFnUXZKem12cm5IbzhWX3BwemJqVDhrUllXYkExSV91NnItbW5aWTFEeFM?oc=5",
+   "source": "sky-budget スカイバジェット",
+   "published": "2027-01-02T09:28:39+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2027-01-02T12:42:06.873396+09:00"
   }
  },
  "pages": {
@@ -11142,97 +11120,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 8件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 8件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 6件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 4件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2027-01-02T08:28:15.874950+09:00"
+   "checked": "2027-01-02T12:42:06.873396+09:00"
   }
  }
 }
