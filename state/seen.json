@@ -348,17 +348,6 @@
    "travel": [],
    "first_seen": "2026-11-18T20:28:51.210721+09:00"
   },
-  "a2e5d356d3efe500": {
-   "id": "a2e5d356d3efe500",
-   "title": "最大「5万円OFF」クーポンを先着で配布中。航空券＋ホテルの「たす旅」で『ブラックフライデーセール』が始まってる - 神戸ジャーナル",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DblZiQU1NNFVQSU1yU3dQZjlHM1pYWmxzdzZNRW5QZHRnTDdtckZIRE5tcHdaanhJcUFQOUI2ejFSTC1QYXJuTnV6TDdiNkRWMXVPQWhVcDN3Z0puNUE?oc=5",
-   "source": "神戸ジャーナル",
-   "published": "2026-11-18T19:05:37+09:00",
-   "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-18T20:28:51.210721+09:00"
-  },
   "082f39689ff079cc": {
    "id": "082f39689ff079cc",
    "title": "JTBの九州ふっこう応援割まとめ、福岡県11月18日追加配布｜クーポン併用割引OK（るるぶトラベルも同時開催） - トラベラーズナビ",
@@ -408,17 +397,6 @@
    "dates": [
     "2027-11-19"
    ],
-   "travel": [],
-   "first_seen": "2026-11-19T05:23:14.213391+09:00"
-  },
-  "96f3df6218e38092": {
-   "id": "96f3df6218e38092",
-   "title": "HIS、新ブランド「TABIOOPS!」で初のブラックフライデーセール開催",
-   "link": "https://www.traicy.com/posts/20261118388432/",
-   "source": "Traicy",
-   "published": "2026-11-18T19:31:40+09:00",
-   "announce": false,
-   "dates": [],
    "travel": [],
    "first_seen": "2026-11-19T05:23:14.213391+09:00"
   },
@@ -1586,17 +1564,6 @@
    "source": "トラベラーズナビ",
    "published": "2026-11-22T00:04:41+09:00",
    "announce": false,
-   "dates": [],
-   "travel": [],
-   "first_seen": "2026-11-24T22:31:14.005515+09:00"
-  },
-  "7d398913970f9161": {
-   "id": "7d398913970f9161",
-   "title": "\"ホワイトフライデーセール\" 開催決定！ 花嫁の“純白”をテーマにしたウエディング版タイムセール『ホワイトフライデー』を5日間限定で販売！ - PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SY0hlNU5oRVNQNkM5TmxrWTJ6WE5kb1Jqd0tQbTVEYmU4UEZvVkFsS2VTM01RNFdQZ1hENFByQTJKZllxZ1Y0T2Q5dkJlMHJSWUFrcWxCYnRCR3p4c3VGMWU2SzdReWVCN1E?oc=5",
-   "source": "PR TIMES",
-   "published": "2026-11-18T15:30:01+09:00",
-   "announce": true,
    "dates": [],
    "travel": [],
    "first_seen": "2026-11-24T22:31:14.005515+09:00"
@@ -11042,6 +11009,30 @@
    "dates": [],
    "travel": [],
    "first_seen": "2027-01-02T14:52:22.553704+09:00"
+  },
+  "e2a0ec3ca5a01ae1": {
+   "id": "e2a0ec3ca5a01ae1",
+   "title": "トリップドットコム、初売りキャンペーンを1月4日開始 韓国・台湾ホテル1泊2,027円 - TRAICY（トライシー）",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80S1FyTHFzMFRucFk0cHBLeFZMbnViaVhhbzk1ZXJGdllibHhsOHljdGxNMnRkZ2pLUGtYeTlQaHVNMmp5a1IzVlZwcUFrRVpTME5XWjRQUQ?oc=5",
+   "source": "TRAICY（トライシー）",
+   "published": "2027-01-02T17:28:46+09:00",
+   "announce": true,
+   "dates": [
+    "2027-01-04"
+   ],
+   "travel": [],
+   "first_seen": "2027-01-02T22:28:50.574281+09:00"
+  },
+  "6c0ad4d5e6eafa4f": {
+   "id": "6c0ad4d5e6eafa4f",
+   "title": "動画編集向けのロジクール製左手デバイスが40％OFF！Amazonでセール中【本日みつけたお買い得情報】 - au Webポータル",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Oc0VKRzZzYVgxQ25lclRsV0NtaWxHUVdRX2YxMHEtZzAyVGpfU3B1b0pzLTZtekJXMGg0TlFqTm1fWUwtQUVMdXd3T3VaLUZhYTFnYTFrZzFJQjZOX3lHblU3cVlJTk5VQ1VVRlJR?oc=5",
+   "source": "au Webポータル",
+   "published": "2026-12-29T10:33:58+09:00",
+   "announce": false,
+   "dates": [],
+   "travel": [],
+   "first_seen": "2027-01-02T22:28:50.574281+09:00"
   }
  },
  "pages": {
@@ -11098,97 +11089,97 @@
    "url": "https://www.traicy.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "Aviation Wire": {
    "url": "https://www.aviationwire.jp/feed",
    "ok": true,
    "note": "記事 10件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "たびりす": {
    "url": "https://tabiris.com/feed",
    "ok": true,
    "note": "記事 30件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "ANA 国内線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "ANA 国際線タイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/international/theme/special_prj/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "ANA 国内ツアータイムセール": {
    "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
    "ok": false,
    "note": "中身を読み取れませんでした（JavaScriptで表示するサイトの可能性）",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "JAL 国内線タイムセール": {
    "url": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "Peach トップ": {
    "url": "https://www.flypeach.com/",
    "ok": true,
    "note": "セール関連の文 8件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "Peach セール": {
    "url": "https://www.flypeach.com/um/specials/sale/sale",
    "ok": true,
    "note": "セール関連の文 8件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "ジェットスター": {
    "url": "https://www.jetstar.com/jp/ja/deals",
    "ok": false,
    "note": "ReadTimeout",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "スカイマーク": {
    "url": "https://www.skymark.co.jp/ja/",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "ZIPAIR": {
    "url": "https://www.zipair.net/ja",
    "ok": false,
    "note": "HTTP 403（アクセスを拒否された可能性）",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "スプリング・ジャパン": {
    "url": "https://jp.ch.com/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "スターフライヤー": {
    "url": "https://www.starflyer.jp/",
    "ok": true,
    "note": "セール関連の文 6件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "ソラシドエア": {
    "url": "https://www.solaseedair.jp/",
    "ok": true,
    "note": "セール関連の文 4件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   },
   "AIRDO": {
    "url": "https://www.airdo.jp/",
    "ok": true,
    "note": "セール関連の文 1件",
-   "checked": "2027-01-02T14:52:22.553704+09:00"
+   "checked": "2027-01-02T22:28:50.574281+09:00"
   }
  }
 }
